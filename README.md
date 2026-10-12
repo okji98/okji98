@@ -1,76 +1,60 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:4B0082&height=230&section=header&text=Back-End%20Developer%20in%20Progress&fontColor=ffffff&fontSize=30&desc=기술과+사람+사이를+잇는+개발자가+되고+싶습니다.&descSize=18&descAlign=50&descAlignY=70)
+# 옥현우 · Java Backend Developer
 
+실제 결제가 돌아가는 산업안전보건 SaaS **SAFETY112**를 혼자서 처음부터 운영까지 개발했습니다.
+기능을 만드는 것보다 **"정말 맞게 동작하는가"를 증명하는 일**에서 가장 많이 배웠습니다.
 
-<div>
-  <!--Body-->
-  
-  ## About Me
-  #### 백엔드 개발자를 꿈꾸는 열정 가득한 개발 꿈나무입니다!<br/>
-  #### 언제나 긍정적인 마인드로, 끝까지 파고들며 성장할 자신이 있습니다.<br/>
-  #### 작은 것도 놓치지 않고 배우며, 하나씩 성장해나가는 걸 즐깁니다.
-  <br/>
-  <br/>
-  
-  ## Tech Stack
-  ### Language
-  <!--Java-->
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white"/>
-  <!--Python-->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/>
-  <!--HTML5-->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>
-  <!--CSS-->
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
-  <br/>
-  
-  ### Library
-  <!--Hibernate-->
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=Hibernate&logoColor=white"/>
-  <!--Spring Data JPA-->
-  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=Spring&logoColor=white"/>
-  <br/>
-  
-  ### Framework
-  <!--Spring Boot-->
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=Spring%20Boot&logoColor=white"/>
-  <br/>
-  
-  ### ETC
-  <!--Amazon AWS-->
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-  <!--MYSQL-->
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <!--PostgreSQL-->
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white"/>
-  <!--Notion-->
-  <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/>
-  <br/>
-  <br/>
-  
-  ## Github Stats
-  <!--[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=okji98)](https://github.com/anuraghazra/github-readme-stats)-->
+📫 dnflsmstltk10@gmail.com · 🔗 [포트폴리오]([포트폴리오 공개 링크])
 
-  ## Tech Stack
-  ### Main Focus
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=Spring%20Boot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=PostgreSQL&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  
-  ### Development Stats
-  ![](https://github-readme-stats.vercel.app/api?username=okji98&show_icons=true&theme=radical&hide_title=true)
-  
-  **Currently Building:** Spring Boot REST API | JWT Authentication | JPA Database Design
+<br>
 
-  <br/><br/>
+## 💼 Experience
 
-  ## One More Thing About Me
-  - 🎯 **목표**: 프론트엔드와같은 다양한 팀원들과의 협업의 즐거움을 느끼는 백엔드 개발자가 되는 것!
-  - 🤝 **성격**: 문제 해결을 즐기고, 팀워크를 중요하게 생각해요.
-  - 💬 **기록 습관**: 노션과 깃허브를 정리하며 성장 중!
-  - ☕ **취미**: 농구, 야구와 같은 열정적인 스포츠를 좋아해요!
+**BlueSystem** · 풀스택 개발자 (1인 개발) · 2025.07 – 현재
+- 산업안전보건 통합 관리 SaaS **SAFETY112** 백엔드·프론트엔드·AWS 인프라·운영 전담
+- 토스페이먼츠 정기결제 기반 구독 과금, 사업장 단위 멀티테넌트, 고객사 폐쇄망 설치판 동시 지원
 
-  <br/>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&vCenter=true&multiline=true&width=435&lines=백엔드+개발자로+한걸음+한걸음+성장중입니다.;함께+배우고+성장하는+개발자가+되겠습니다!"/>
+**(주)이타래** · 웹퍼블리셔 · 2024.02 – 2024.12
 
-</div>
+<br>
+
+## 🛠 Tech Stack
+
+| 분야 | 기술 |
+|---|---|
+| Backend | Java 17, Spring Boot 3, Spring Security (JWT, OAuth2), JPA/Hibernate, JUnit5, Mockito |
+| Database | PostgreSQL |
+| Infra | AWS (ECS Fargate, RDS, S3, ALB, Route 53, CloudWatch), Docker, Docker Compose |
+| Frontend | Next.js 15, React 19, TypeScript, Zustand |
+
+<br>
+
+## 🔍 SAFETY112에서 해결한 문제
+
+> 회사 서비스라 소스 코드는 공개하지 않습니다. 아래 내용은 포트폴리오에 자세히 정리했습니다.
+
+- **정기결제 지연 로딩 버그를 첫 청구일 16일 전에 통합 테스트로 발견**
+  트랜잭션 경계 밖으로 넘어간 프록시로 `LazyInitializationException` 발생 → `LEFT JOIN FETCH`로 최소 수정 (개인 사업장 누락 방지)
+- **카드는 승인됐는데 결제 기록이 롤백되는 경로 제거**
+  결제 기록을 별도 빈의 `REQUIRES_NEW`로 분리, 타임아웃은 "결과 불명"으로 기록, 멱등키 + DB 유니크 제약으로 이중 청구 차단, 웹훅은 PG 재조회로 검증
+- **청구도 만료도 안 되는 "좀비 구독" 정리**
+  조기 return 경로를 재시도(dunning) 정책에 편입, 정리 배치와 관리자 진단 API 제공
+- **멀티테넌트 권한 전수 점검: 누락 6곳 → 0건**
+  `@WorkplaceAccess` + Spring AOP 권한 검사 726개 엔드포인트를 스크립트로 스캔해 IDOR 구멍 차단
+- **법령 마스터 데이터 정확도 23% → 100%**
+  국가법령정보센터 원문 PDF와 CAS 번호로 대조
+
+<br>
+
+## 📚 Now
+
+AI와 빠르게 만들면서 비어 있던 기초를 채우기 위해, SAFETY112의 구독·결제 서버를 **AI 자동완성 없이 처음부터 다시 구현**하고 있습니다.
+
+- [ ] 1–4주 · 계층 구조, JPA 영속성·지연 로딩, Spring Security + JWT
+- [ ] 5–8주 · AOP 권한, 트랜잭션 전파, 정기결제·멱등성·동시성 테스트
+- [ ] 9–12주 · Testcontainers, GitHub Actions CI/CD, Docker 배포
+
+<br>
+
+## 🎓 Education
+
+한국방송통신대학교 컴퓨터과학과 재학 중
