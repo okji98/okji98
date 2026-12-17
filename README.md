@@ -3,7 +3,7 @@
 실제 결제가 돌아가는 산업안전보건 SaaS **SAFETY112**를 혼자서 처음부터 운영까지 개발했습니다.
 기능을 만드는 것보다 **"정말 맞게 동작하는가"를 증명하는 일**에서 가장 많이 배웠습니다.
 
-📫 dnflsmstltk10@gmail.com · 🔗 [포트폴리오]([포트폴리오 공개 링크])
+📫 dnflsmstltk10@gmail.com · 🔗 https://portfolio-site-okji98.vercel.app/
 
 <br>
 
